@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name = "viewport" content = "width = device-width, initial-scale = 1">
+        <title>Enjoy</title>
+
+        <style>
+            #colourButton:checked ~ .page
+            {
+                background-color: rgb(255, 0, 144);
+                color: rgb(255, 255, 0);
+            }
+            #colourButton:checked ~ .page .pad
+            {
+                background-color: rgb(4, 255, 0);
+                color: black;
+            }
+
+            #darkMode:checked ~ .page
+            {
+                background-color: rgb(8, 8, 57);
+                color: chocolate;
+            }
+            #darkMode:checked ~ .page .pad
+            {
+                background-color: rgb(4, 255, 0);
+                color: black;
+            }
+
+            #fancy:checked ~ .page
+            {
+                background-color: black;
+                color: goldenrod;
+            }
+            #fancy:checked ~ .page .pad
+            {
+                background-color: rgb(4, 255, 0);
+                color: black;
+            }
+
+            #deep:checked ~ .page
+            {
+                background-color: black;
+                color: red;
+            }
+            #deep:checked ~ .page .pad
+            {
+                background-color: rgb(4, 255, 0);
+                color: black;
+            }
+
+            .page #thoughts:checked + label,
+            .page #todo:checked + label,
+            .page #ideas:checked + label,
+            .page #random:checked + label,
+            .page #none:checked + label
+            {
+                background-color: aqua;
+                color: black;
+            }
+            .pad
+            {
+                display: none;
+            }
+            .page input[type="radio"]:checked + label + br + .pad
+            {
+                display: block;
+            }
+
+            #yt
+            {
+                color: white;
+                background-color: red;
+            }
+            #tt
+            {
+                color: rgb(233, 35, 147);
+                background-color: black;
+            }
+            #fb
+            {
+                color: white;
+                background-color: blue;
+            }
+            #ig
+            {
+                color: white;
+                background-color: rgb(255, 0, 200);
+            }
+            #netflix
+            {
+                color: red;
+                background-color: black;
+            }
+            #ttv
+            {
+                color: white;
+                background-color: rgb(179, 11, 179);
+            }
+            #chat
+            {
+                color: white;
+                background-color: black;
+            }
+            #spotify
+            {
+                color: black;
+                background-color: rgb(0, 255, 26);
+            }
+            #radio
+            {
+                color: white;
+                background-color: rgb(15, 86, 240);
+            }
+            #draw
+            {
+                color: black;
+                background-color: yellow;
+            }
+            #soft
+            {
+                color: white;
+                background-color: black;
+            }
+            #useless
+            {
+                color: pink;
+                background-color: black;
+            }
+            #fun
+            {
+                color: gold;
+                background-color: grey;
+            }
+            #zoom
+            {
+                color: rgb(246, 234, 10);
+                background-color: brown;
+            }
+            #pp
+            {
+                color: rgb(250, 62, 0);
+                background-color: rgb(69, 212, 69);
+            }
+            #papatap
+            {
+                color: rgb(255, 68, 0);
+                background-color: rgb(161, 154, 154);
+            }
+            #lc2
+            {
+                color: rgb(0, 149, 255);
+                background-color: goldenrod;
+            }
+            #pt
+            {
+                color: silver;
+                background-color: black;
+            }
+            #type
+            {
+                color: yellow;
+                background-color: black;
+            }
+            #universe
+            {
+                color: rgb(13, 177, 13);
+                background-color: rgb(126, 66, 66);
+            }
+
+        </style>
+    </head>
+
+    <body>
+
+        <input type="radio" name="mode" id="colourButton">
+        <label for="colour"> Colour </label>
+
+        <input type="radio" name="mode" id="darkMode">
+        <label for="dark"> Dark </label>
+
+        <input type="radio" name="mode" id="fancy">
+        <label for="boujiee"> Fancy </label>
+
+        <input type="radio" name="mode" id="deep">
+        <label for="deep"> Deep </label>
+
+        <input type="radio" name="mode" id="none">
+        <label for="none"> None </label>
+
+        <div class="page">
+            <div style="text-align: center;">
+                <h1> Write it down </h1>
+            </div>
+
+            <p>
+                The purpose of this page is for you to be able to take instant notes
+                on whatever you want. There is 4 different modes to choose from and 
+                once a mode is selected, you are free to write down whatever you wish.
+                The material you write will be deleted as soon as the website refreshes.
+                Make sure to also have fun with the colour modes.
+            </p>
+
+            <br>
+
+            <p>
+                There is also multiple random links provided to all different sorts
+                of entertaining websites. Ensure to check them out.
+                Keep in mind that <b>some websites only run on computer.</b> 
+            </p>
+
+            <h3> Session selection: </h3>
+            
+            <input type="radio" name="session" id="thoughts">
+            <label for="thoughts"> Thoughts </label>
+            <br>
+            <textarea class="pad" placeholder="Write down your thoughts..."></textarea>
+
+            <br>
+            
+            <input type="radio" name="session" id="todo">
+            <label for="todo"> To-do</label>
+            <br>
+            <textarea class="pad" placeholder="Create your to-do list..."></textarea>
+
+            <br>
+
+            <input type="radio" name="session" id="ideas">
+            <label for="ideas"> Ideas</label>
+            <br>
+            <textarea class="pad" placeholder="Write down your ideas..."></textarea>
+
+            <br>
+
+            <input type="radio" name="session" id="random">
+            <label for="random"> Random </label>
+            <br>
+            <textarea class="pad" placeholder="Thougts and opinions???"></textarea>
+
+            <br>
+
+            <input type="radio" name="session" id="none">
+            <label for="none"> None </label>
+
+            <br>
+
+            <h3> Entertainment links: </h3>
+
+            <a href="https://www.youtube.com" target="_blank" id="yt"> YouTube </a>
+            <br> <br>
+            <a href="https://www.tiktok.com" target="_blank" id="tt"> TikTok </a>
+            <br> <br>
+            <a href="https://www.facebook.com" target="_blank" id="fb"> Facebook </a>
+            <br> <br>
+            <a href="https://www.instagram.com" target="_blank" id="ig"> Instagram </a>
+            <br> <br>
+            <a href="https://www.netflix.com" target="_blank" id="netflix"> Netflix </a>
+            <br> <br>
+            <a href="https://www.twitch.tv" target="_blank" id="ttv"> Twitch </a>
+            <br> <br>
+            <a href="https://chatgpt.com" target="_blank" id="chat"> ChatGPT </a>
+            <br> <br>
+            <a href="https://open.spotify.com" target="_blank" id="spotify"> Spotify </a>
+            <br> <br>
+            <a href="https://radio.garden" target="_blank" id="radio"> Radio Garden </a>
+            <br> <br>
+            <a href="https://quickdraw.withgoogle.com" target="_blank" id="draw"> Quick Draw! </a>
+            <br> <br>
+            <a href="https://asoftmurmur.com" target="_blank" id="soft"> A Soft Murmur </a>
+            <br> <br>
+            <a href="https://theuselessweb.com" target="_blank" id="useless"> The Useless Web </a>
+            <br> <br>
+            <a href="https://neal.fun" target="_blank" id="fun"> Neal.fun</a> 
+            <br> <br>
+            <a href="https://zoomquilt.org" target="_blank" id="zoom"> Infinite Zoom </a>
+            <br> <br>
+            <a href="https://pointerpointer.com" target="_blank" id="pp"> Pointer Pointer </a>
+            <br> <br>
+            <a href="https://patatap.com" target="_blank" id="papatap"> Papatap </a>
+            <br> <br>
+            <a href="https://littlealchemy2.com" target="_blank" id="lc2"> Little Alchemy 2 </a>
+            <br> <br>
+            <a href="https://www.pixelthoughts.co" target="_blank" id="pt"> Pixel Thoughts </a>
+            <br> <br>
+            <a href="https://play.typeracer.com" target="_blank" id="type"> Type Racer </a>
+            <br> <br>
+            <a href="https://htwins.net/scale2/" target="_blank" id="universe"> The Scale of the Universe </a>
+        </div>
+
+    </body>
+
+
+
+</html>
